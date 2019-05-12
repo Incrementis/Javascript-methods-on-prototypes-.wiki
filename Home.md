@@ -72,6 +72,6 @@ The colored areas are just for a better readability in the wiki and are not part
 2. Start this projects "**index.html**" within Incognito window
 3. Press F12 on your keyboard to open up chromes debugging tools.
 4. Left click the item [_memory_](https://developers.google.com/web/tools/chrome-devtools/memory-problems/memory-101) in the debugging tools.
-5. Use the option "_Heap snapshot_" and press the ![ERROR: No image found!](https://github.com/Incrementis/Javascript-methods-on-prototypes-/blob/master/wiki_images/Figure2.png) to generate a file.
+5. Use the option "_Heap snapshot_" and press the button ![ERROR: No image found!](https://github.com/Incrementis/Javascript-methods-on-prototypes-/blob/master/wiki_images/Figure2.png) to generate a file.
 6. Generate instances and make another heap snapshot. The second file should be larger in size now.
 7. For more detailed heap analyzis, please check out the sources beneath.
