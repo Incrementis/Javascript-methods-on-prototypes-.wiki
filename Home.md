@@ -53,6 +53,16 @@ The user interaction part should look like the content as seen below by starting
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-methods-on-prototypes-/blob/master/wiki_images/Figure1.png)
 
+* Radio 🅱️utton "_Healthy Growth_" is the option to be selected for storing class methods in prototype
+
+* Radio 🅱️utton "_Unhealthy Growth_" is the option to be selected for storing class methods with the keyword _**this**_
+
+* The input in area "_Select Number of Growth_" defines how many instances of the specific class depending on options within the area "_Select Type of Growth_" will be generated
+
+* 🅱️ utton "_START_" generates the instances
+
+* 🅱️ utton "_REFRESH_" refreshes the page (for cleaning memory)
+
 
 The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
