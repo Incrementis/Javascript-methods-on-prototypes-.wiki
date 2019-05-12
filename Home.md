@@ -38,7 +38,8 @@ function MyClass()
 //Here is the difference to the first code snippet
 MyClass.prototype.attribute = true;
 
-//Both have no member variable "attribute", but access to the variable "prototype.attribute"
+//Both have no member variable "attribute", 
+//but access to the variable "prototype.attribute"
 var MyFirstInstance = new MyClass();
 var MySecondInstance = new MyClass();
 ```
