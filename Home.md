@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-new-agnostic/wiki)|
-[NEXT PROJECT  :arrow_forward: ](#)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)
 ***
 
 It is recommended to use javascript`s [prototype](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki) when implementing methods or member variables  within function-classes.
