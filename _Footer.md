@@ -4,7 +4,7 @@ This knowledge was gained:
 
 Sources:
 
-* [Memory Terminology ](https://developers.google.com/web/tools/chrome-devtools/memory-problems/memory-101) by  By [Meggin Kearney](https://developers.google.com/web/resources/contributors/megginkearney) 
+* [Memory Terminology ](https://developers.google.com/web/tools/chrome-devtools/memory-problems/memory-101) by [Meggin Kearney](https://developers.google.com/web/resources/contributors/megginkearney) 
 
 * [The Breakpoint Ep. 8: Memory Profiling with Chrome DevTools](https://www.youtube.com/watch?v=L3ugr9BJqIs) by Google Developers
 
