@@ -8,7 +8,7 @@
 
 It is recommended to use javascript`s [prototype](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki) when implementing methods or member variables  within function-classes.
 
-📕 One reason to do that could be the reducing of memory usage.
+📕 One reason to do that would be the reducing of memory usage.
 
 ## Here follows two code examples
 
