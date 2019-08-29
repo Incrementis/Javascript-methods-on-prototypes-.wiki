@@ -44,7 +44,7 @@ var MyFirstInstance = new MyClass();
 var MySecondInstance = new MyClass();
 ```
 
-The first code snippet should have more memory demands then the second one.
+The first code snippet should have more memory demands than the second one.
 The reason for that it seems, is that, that the member variable _**attribute**_ in the first code snippet exists in both instances (sum is two variables in memory), while in the second code snippet both instances should only have access to the variable _**prototype.attribute**_ (sum is only one variable in memory).
 
 
